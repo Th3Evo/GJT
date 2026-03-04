@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}GibJohn Tutoring{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="icon" type="image/file-extension" href="{{ url_for('static', filename='logo.png') }}">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+    <div class="container-fluid">
+        <span class="navbar-brand fw-bold">GJ Tutoring</span>
+
+        <div>
+            <a class="nav-link d-inline text-white" href="/home">Home</a>
+            <a class="nav-link d-inline text-white" href="/store">Store</a>
+            <a class="nav-link d-inline text-white" href="/information">Info</a>
+        </div>
+    </div>
+</nav>
+
+<main class="flex-fill">
+    <div class="container mt-5">
+        {% block content %}{% endblock %}
+    </div>
+</main>
+
+<footer class="bg-dark text-white pt-4 pb-2">
+    <div class="container text-center text-md-left">
+        <div class="row">
+
+            <div class="col-md-4 mb-3">
+                <h5 class="fw-bold">GJ Tutoring</h5>
+                <p class="small">
+                    Level up your learning with quizzes, XP, and more.
+                    Bringing fun and education together.
+                </p>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <h5 class="fw-bold">Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="/" class="text-white text-decoration-none">Home</a></li>
+                    <li><a href="/store" class="text-white text-decoration-none">Store</a></li>
+                    <li><a href="/info" class="text-white text-decoration-none">Info</a></li>
+                    <li><a href="/home" class="text-white text-decoration-none">Quizzes</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <h5 class="fw-bold">Follow Us</h5>
+                <p class="small">Coming soon...</p>
+            </div>
+
+        </div>
+
+        <hr class="border-light">
+        <div class="text-center pb-2">
+            &copy; 2026 GJ Tutoring. All rights reserved.
+        </div>
+    </div>
+</footer>
+
+</body>

@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block title %}Welcome | GJ Tutoring{% endblock %}
+
+{% block content %}
+
+<div class="container py-5">
+
+    <div class="row align-items-center">
+
+        <div class="col-lg-6 text-center mb-4">
+            <img src="{{ url_for('static', filename='logo.png') }}"
+                 class="img-fluid"
+                 style="max-height:420px;">
+        </div>
+
+        <div class="col-lg-6 text-center text-lg-start">
+
+            <h1 class="display-5 fw-bold mb-3">
+                The free, fun, and effective way to learn
+            </h1>
+
+            <p class="lead text-muted mb-4">
+                Build skills, earn XP, and level up your knowledge with interactive quizzes.
+            </p>
+
+            <a href="/register" class="btn btn-success btn-lg px-5 mb-3">
+                GET STARTED
+            </a>
+
+            <br>
+
+            <a href="/login" class="btn btn-outline-secondary btn-lg px-5">
+                I ALREADY HAVE AN ACCOUNT
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

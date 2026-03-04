@@ -1,0 +1,78 @@
+body {
+    background: linear-gradient(135deg, #ffffff, #f8fafc);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+    background: linear-gradient(90deg, #1e293b, #0f172a);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.navbar .nav-link {
+    font-weight: 500;
+    margin-right: 15px;
+    transition: 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #38bdf8 !important;
+    transform: translateY(-2px);
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #4f46e5, #06b6d4);
+    padding: 60px 30px;
+    border-radius: 20px;
+    color: white;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    margin-bottom: 50px;
+}
+
+.card {
+    border-radius: 18px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+    font-size: 1.4rem;
+}
+
+.btn {
+    border-radius: 12px;
+    font-weight: 600;
+    padding: 12px;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.quiz-card {
+    border-radius: 15px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    background: linear-gradient(135deg, #fdfbfb, #ebedee);
+}
+
+.quiz-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.btn-gradient {
+    background: linear-gradient(90deg, #4ade80, #22d3ee);
+    color: white;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-gradient:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
